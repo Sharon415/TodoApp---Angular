@@ -1,10 +1,10 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Tarea } from '../../modelos/tarea.modelo';
-import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 
 @Component({
   selector: 'app-formulario-tareas',
-  imports: [],
+  imports: [ReactiveFormsModule],
   templateUrl: './formulario-tareas.html',
 })
 export class FormularioTareas {

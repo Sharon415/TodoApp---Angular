@@ -1,0 +1,59 @@
+<div class="bg-white rounded-2x1 shadow-1g p-6">
+
+
+    <h2 class="text-x1 font-semibold mb-4 text-gray-800">
+        {{ tareaEditar ? 'Editar tarea' : 'Nueva Tarea' }}
+    </h2>
+
+    <form [formGroup]="formulario" (ngSubmit)="enviar()">
+
+        <div class="mb-4" >
+            <label class="block text-sm font-medium text-gray-600 mb-1">
+                Titulo
+            </label>
+            <input
+            formControlName="Titulo"
+            type="text"
+            class="w-full border rounded-lg p2 focus:ring focus:ring-gray-300"
+            placeholder="Tarea Angular">
+        </div>
+
+        <div class="mb-4">
+            <label class="block text-sm fond medium text-gray-600 mb-1">
+                Descripcion
+            </label>
+            <textarea 
+            formControlName="descripcion"
+            rows="3"
+            class="w-full border rounded-lg p-2 focus:ring focus:ring-gray-300"
+            placeholder="Estudiar Componentes"
+            ></textarea>
+        </div>
+
+        <div class="mb-6">
+            <label class="block text-sm font-medium text-gray-600 mb-1">
+                Estado
+            </label>
+            <select 
+            formControlName="estado"
+            class="w-full border rounded-lg p-2">
+            <option value="pendiente">Pendiente</option>
+            <option value="en desarrollo">En desarrollo</option>
+            <option value="completado"> Completado</option>
+        </select>
+
+        <div class="flex justify-end">
+            <button 
+            type="submit"
+            class="bg-black text-white px-6 py-2 rounded-lg hover:bg-gray-800 transcipcion">
+            {{ tareaEditar ? 'Actualizar Tarea' : 'Crear Tarea'}}
+        
+        </button>
+       
+        </div>
+        
+
+        </div>
+
+    </form>
+</div>

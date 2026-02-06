@@ -1,9 +1,10 @@
-import { Component, EventEmitter, Input, output, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Tarea } from '../../modelos/tarea.modelo';
+import { NgClass } from "../../../../node_modules/@angular/common/types/_common_module-chunk";
 
 @Component({
   selector: 'app-lista-tareas',
-  imports: [],
+  imports: [NgClass],
   templateUrl: './lista-tareas.html',
 })
 export class ListaTareas {

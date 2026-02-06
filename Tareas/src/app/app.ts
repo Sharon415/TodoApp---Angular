@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { FormularioTarea } from "./componentes/formulario-tareas/formulario-tarea";
+import { FormularioTareas } from "./componentes/formulario-tareas/formulario-tareas";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, FormularioTarea],
+  imports: [RouterOutlet,  FormularioTareas],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
